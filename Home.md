@@ -1,3 +1,3 @@
 Bienvenido a la Wiki de simuladores de Sistemas Operativos
 
-![simuladores](https://pixabay.com/es/illustrations/signo-de-interrogaci%C3%B3n-pensar-2318030/)
+![simuladores](https://cloud.educa.madrid.org/s/k97yg2Q8HJa3Wzt)
